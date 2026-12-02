@@ -28,6 +28,7 @@ I'm currently learning and building my skills in Java Backend Development, focus
 
 - [JAVA](https://github.com/sumeetmakaria18/JAVA) – Java programming practice.
 - [JAVA-REVISION](https://github.com/sumeetmakaria18/JAVA-REVISION) – Java revision, frontend practice and mini projects.
+- [SQL-Learning](https://github.com/sumeetmakaria18/SQL-Learning) – SQL queries, MySQL practice and database management concepts.
 
 ## 🎯 2026 Goals
 
