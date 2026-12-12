@@ -29,15 +29,30 @@ I'm currently learning and building my skills in Java Backend Development, focus
 - [JAVA](https://github.com/sumeetmakaria18/JAVA) – Java programming practice.
 - [JAVA-REVISION](https://github.com/sumeetmakaria18/JAVA-REVISION) – Java revision, frontend practice and mini projects.
 - [SQL-Learning](https://github.com/sumeetmakaria18/SQL-Learning) – SQL queries, MySQL practice and database management concepts.
-- ### 🚀 QueueLess
-[QueueLess](https://github.com/sumeetmakaria18/QueueLess) – A multi-business, multi-branch queue management system. Database designed using MySQL with relational tables, foreign keys, constraints, business roles, token management and notifications.
 
-## 🎯 2026 Goals
+### 🚀 QueueLess
+
+[QueueLess](https://github.com/sumeetmakaria18/QueueLess)
+
+A multi-business, multi-branch queue management system.
+
+**Database:** MySQL
+
+Features include:
+- Multi-business and multi-branch management.
+- User roles and staff assignments.
+- Departments and services.
+- Business hours and breaks.
+- Token booking and status management.
+- Token status history.
+- Notifications and feedback.
+
+## 🎯 2027 Goals
 
 - Strengthen Java and DSA fundamentals.
-- Build a complete backend project using Spring Boot.
-- Improve database and REST API skills.
-- Learn professional development practices.
+- Complete QueueLess using Spring Boot and MySQL.
+- Build REST APIs and gain backend development experience.
+- Improve problem-solving and system design fundamentals.
 - Secure a Java Backend Development Internship.
 
 ## 📫 Connect With Me
@@ -47,4 +62,3 @@ I'm currently learning and building my skills in Java Backend Development, focus
 ---
 
 **Learning every day. Building something better every day. 🚀**
-
